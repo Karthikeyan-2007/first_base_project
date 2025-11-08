@@ -1,0 +1,674 @@
+body{
+    background-color: rgb(243, 250, 250);
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+}
+#full{
+    display:block;
+}
+.side{
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    background-color: white;
+    width: 20%;
+    height:100%;
+    border-radius: 10px;
+    position: fixed;
+    overflow: hidden;
+    display: block;
+}
+.head{
+    font-size: 50px;
+    text-align: center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-top: 50px;
+    color: rgb(51,50,50);
+}
+.fullion{
+    position: relative;
+    left:27px;
+    top:20px;
+}
+.ion{
+    border-radius:10px;
+    padding-top:20px;
+    font-size: 30px;
+    border: none;
+    margin: 15px;
+    cursor: pointer;
+    color: rgb(51,50,50);
+}
+.menu{
+    width:20%;
+    padding:7px;
+    margin-top:7%;
+}
+.menu button{
+    background-color: rgb(236, 235, 235);
+    border: none;
+    padding: 10px 0px;
+    width: 450%;
+    margin:13%;
+}
+.cre-sub button{
+    width: 150px;
+    margin: 10% 100%;
+    border-color: rgb(61, 103, 111);
+    border-radius: 6px;
+    padding:3px 30px;
+}
+.cre-sub button:hover{
+    box-shadow: 0 0 30px rgb(61, 103, 111);
+    background-color: rgb(43, 172, 166);
+    color: white;
+    border: 5px;
+    border-color: white;
+}
+.search-bar{
+    box-shadow: 10px rgba(0,0,0,0.1);
+    border: 3px solid rgb(3, 104, 109);
+    border-radius: 10px;
+    width: 79%;
+    background-color:rgb(43, 172, 166);
+    position: fixed;
+    display: flex;
+    padding: 20px 0px 20px 0px;
+    left: 20.5%;
+}
+.samllio{
+    display: none;
+    font-size: 40px;
+}
+.search-bar input[type="search"] {
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid rgb(3,104,109);
+    font-size: 17px;
+    border-radius: 15px;
+    margin: 0% 3% 0% 0%;
+}
+.search-bar button{
+    border:2px solid rgb(3,104,109);
+    background-color: rgb(61, 103, 111);
+    font-size: 15px;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    letter-spacing: 0.1em;
+    padding:7px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin: 0px 5px;
+    width: 10%;
+}
+.smallside{
+    background-color: rgb(64, 64, 64);
+    width: 240px;
+    height:640px;
+    position: fixed;
+    top: 90px;
+    color: white;
+    display: none;
+}
+.smallside button{
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(64, 64, 64);
+    color: white;
+    border: 2px solid rgba(0,0,0,0.2);
+    margin-top: -2px;
+}
+.regester{
+    position: fixed;
+    right: 270px;
+    top:15%;
+    box-shadow:0 0 10px rgb(0,0,0,0.4);
+    background-color: rgba(255, 255, 255, 0.526);
+    border-radius: 20px;
+    width: 1000px;
+    height: 500px;
+}
+#regester{display: none;}
+.login{
+    position: fixed;
+    top: 140px;
+    right: 300px;
+    box-shadow: 0 0 0px rgb(0,0,0,0.1);
+    width:440px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#signin{
+    position: fixed;
+    top: 100px;
+    right:300px;
+    box-shadow: 0 0 0px rgb(0,0,0,0.1);
+    width: 440px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: none;
+}
+.filter{
+    background-color: rgb(250, 250, 250);
+    width: 470px;
+    height:550px;
+    border-radius: 10px;
+    position: fixed;
+    right: 1%;
+    top: 13%;
+    border: 2px solid rgb(3, 104, 109);
+    display: none;
+    z-index: 1;
+}
+.filteritembutton button{
+    background-color: rgb(227, 224, 224);
+    border: none;
+    font-size: 15px;
+    width: 130px;
+    padding: 20px;
+}
+.filteritembutton button:hover{
+    background-color: rgb(250, 250, 250);
+} 
+.pricefull{
+    width: 300px;
+    padding-left: 20px;
+    display: non;
+}
+.price{
+    box-shadow:0 0 10px rgba(230,229,229);
+    background-color: rgb(230, 229, 229);
+    border-radius: 10px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-left: 5%;
+    padding-bottom: 20px;
+}
+.price input[type="range"]{
+    display: flex;
+    flex-grow: 1;
+    width: 85%;
+    padding-left: 5%;
+}
+.catagoryfull{
+    width: 300px;
+    padding-left: 20px;
+    margin-top: -15px;
+    display: none;
+}
+.catagoryfull button{
+    padding: 10px;
+    border-radius: 10px;
+    margin: 1%;
+    background-color: rgba(250,250,250);
+    border:2px solid rgba(175, 173, 173);
+}
+.offersfull{
+    width: 300px;
+    padding-left: 20px;
+    display: none;
+}
+.main{
+    box-shadow:0 0 0px rgba(0,0,0,0.1);
+    border: 3px solid rgb(3, 104, 109);
+    background-color: white;
+    border-radius: 10px;
+    width: 79%;
+    position: absolute;
+    left: 20.5%;
+    top:13%;
+    display: block;
+}
+.product-item{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin:20px 20px 60px 20px;
+}
+.product-item div{
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    width: 210px;
+    height: 320px;
+    border-radius: 10px;
+    background-color:rgb(242, 246, 246);
+    margin: 5px 0px 10px 0px;
+}
+.product-item div button{
+    border-radius: 100%;
+    font-size: 15px;
+    padding:7px;
+    color: white;
+    background-color: rgb(3,104,109);
+    border: 2px solid rgb(3,104,109);
+    position: absolute;
+    margin-left: 20px;
+}
+.product-item div .like{
+    position: absolute;
+    font-size: 30px;
+    margin-left: 170px;
+    margin-top: 10px;
+    color:lightgray;
+}
+.product-item div .button{
+    padding: 7px;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 190px;
+    margin: 10px;
+    margin-left: 0px;
+}
+.product-item div .button:hover{
+    background-color: rgb(0, 161, 169);
+}
+.product-item div .button:active{
+    background-color: rgba(3,104,109,0.5);
+}
+.product-item div img{
+    margin: 10px 10px 0px 10px;
+    width: 90%;
+    height: 170px;
+    border: 2px solid lightgray;
+    background-color: white;
+    border-radius: 10px;
+}
+.product-item div nav{
+    margin: 10px;
+}
+.product-item div nav span{
+    display: -webkit-box;
+    -webkit-box-orient: vertical; 
+    overflow: hidden; 
+    -webkit-line-clamp: 2;
+    height: 2em;
+    line-height: 1em;
+    margin-bottom: -15px;
+}
+.product-item div nav spam{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}
+.product-item div nav star{
+    margin-left: 90px;
+}
+.product-item div nav star ion-icon{
+    color: gold;
+    font-size: 12px;
+}
+.textfooter{
+    display: flex;
+}
+.footerside{
+    width: 50%;
+}
+.sms{
+    box-shadow: 10px rgba(0,0,0,0.1);
+    background-image: url("image/bg login.png");
+    border: 3px solid rgb(3, 104, 109);
+    border-radius: 10px;
+    width: 99.5%;
+    height: 99%;
+    position: fixed;
+    display: none;
+}
+.otp-field {
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    margin: 0 auto;
+    padding-right: 40px;
+}
+.otp-field input {
+    width: 30px;
+    height: 40px;
+    text-align: center;
+    font-size: 20px;
+    margin: 3px;
+    border-radius: 5px;
+    border:2px solid black;
+}
+.account{
+    background-image: url("image/acc image.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 300px;
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+    background-color: white;
+    width: 79%;
+    margin-left: 20.5%;
+    border: 2px solid rgb(3,104,109);
+    border-radius: 10px;
+    display: none;
+}
+.accountmain{
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+    background-color: rgba(248, 248, 248,0.9);
+    width: 90%;
+    margin:130px auto;
+    display: flex;
+
+}
+.accountside{
+    border-right: 2px solid rgb(3,104,109);
+    width: 1000px;
+    text-align: center;
+}
+.accountside button{
+    width: 100.5%;
+    padding: 7px;border: 2px solid rgb(3,104,109);
+    background-color: rgb(250, 250, 250);
+    margin-top: -2px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.memberaccess button{
+    background-color: rgb(4, 146, 153);
+    color: white;
+    font-weight:bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.constinformation{
+    display:flex;
+    flex-wrap: wrap;
+}
+.constinformation button{
+    border: 2px solid lightgrey;
+    width: 350px;
+    text-align: left;
+    padding: 10px 0px 10px 20px;
+    margin: 8px 10px;
+    border-radius: 10px;
+}
+.constinformation input{
+    border: 2px solid lightgrey;
+    width: 330px;
+    padding: 10px 0px 10px 20px;
+    margin: 8px 10px;
+    border-radius: 10px;
+}
+.order{
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+    background-color: rgb(238, 254, 255);
+    width: 79%;
+    margin-left: 20.5%;
+    border: 2px solid rgb(3,104,109);
+    border-radius: 10px;
+    display: none;
+    flex-wrap: wrap;
+    overflow: hidden;
+    position: fixed;
+}
+.ordermain{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(51,50,50);
+    padding:20px 20px 0px 50px;
+    overflow-y: scroll;
+    overflow-x:hidden;
+    width:700px;
+    height: 715px;
+}
+.carditem div{
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+    border-radius: 10px;
+    width:95%;
+    height: 150px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding:15px;
+    display: flex;
+    margin: 20px 0px;
+}
+.carditem div input{
+    width: 150px;
+    height: 20px;
+    z-index: 1;
+}
+.carditem div img{ 
+    margin: 0px 10px 0px -35px;
+    width: 150px;
+    border: 2px solid lightgray;
+    background-color: white;
+    border-radius: 10px;
+}
+.carditem div nav span{
+    display: -webkit-box;
+    width: 480px;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 4;
+    height: 4.7em;
+    margin-bottom: -20px;
+}
+.carditem div nav button{
+    width: 100px;
+    padding: 5px;
+    color: white;
+    background-color: rgb(3,104,109);
+    border:2px solid rgb(3,104,109);
+    border-radius: 10px;
+    margin: 10px 0px 0px 50px;
+}
+.carditem div nav spam{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}
+.carditem div nav star{
+    margin-left: 90px;
+}
+.carditem div nav star ion-icon{
+    color: gold;
+    font-size: 12px;
+}
+.carditem div nav ion-icon{
+    font-size: 15px;
+    color: rgb(225, 0, 255);
+}
+.carditem div pdf{
+    border: 2px solid gray;
+    border-style:dashed;
+    padding: 3px 20px ;
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.carditem div mus{
+    border: 2px solid gray;
+    border-style:dashed;
+    padding: 3px 20px ;
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.subscription{
+    box-shadow: 10px rgba(0,0,0,0.1);
+    border: 3px solid rgb(3, 104, 109);
+    background-color: white;
+    border-radius: 10px;
+    width: 99.5%;
+    height:730px;
+    display: none;
+}
+.fullsubbox{
+    position: absolute;
+    display: flex;
+    margin: -200px 0px 0px 12%;
+    flex-wrap: wrap;
+}
+.subbox{
+    box-shadow: 0 0 10px rgb(0,0,0,0.2);
+    background-color: white;
+    border-radius: 10px;
+    width: 300px;
+    height: 500px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 30px;
+}
+.payment{
+    background-color: rgba(0,0,0,0.6);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    display: none;
+    z-index: 1;
+}
+.inpayment{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 59%;
+    background-color: white;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 2%;
+}
+#paynone{
+    display: block;
+}
+#subaum{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.paysub{
+    box-shadow:0 0 10px rgba(0,0,0,0.03);
+    width: 93%;
+    height: 30px;
+    border-radius: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px 30px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgba(0,0,0,0.03);
+    transition-duration: 1s;
+    overflow: hidden;
+}
+.paysub button{
+    border: 2px solid rgb(255, 178, 102);
+    background-color: rgb(255, 178, 102);
+    padding: 10px;
+    width: 25%;
+    border-radius:5px;
+    position: relative;
+    top: -12px;
+    letter-spacing: 0.1em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 1000;
+}
+#secondtotal{
+    display: none;
+}
+@media (max-width:760px) {
+    .side{
+        display: none;
+    }
+    .search-bar{
+        width: 99%;
+        left:0px;
+    }
+    .samllio{
+        display: block;
+    }
+    .search-bar input{
+        width: 20px;
+    }
+    .search-bar button{
+        width: 20%;
+    }
+    .regester img{
+        display: none;
+    }
+    .regester{
+        left:10%;
+        width: 83%;
+    }
+    .login{
+        left:17%;
+        width: 70%;
+    }
+    #signin{
+        left:17%;
+        width: 70%;
+    }
+    .main{
+        width: 99%;
+        left:0px;
+    }
+    .textfooter{
+        display: block;
+    }
+    .footerside{
+        width: 100%;
+    }
+    .bottomfooter{
+        margin-top: 50%;
+    }
+    .account{
+        margin-left: 0px;
+        width: 100%;
+    }
+    .accountmain{
+        display: block;
+    }
+    .accountside{
+        width: 100%;
+        border-bottom: 2px solid rgb(3, 104, 109);
+    }
+    .subscription{
+        width: 99%;
+        height: 1220px;
+    }  
+    .fullsubbox{
+        display: block;
+    }
+    .order{
+        margin-left: 0px;
+        width: 99%;
+    }
+}
+@media(max-width:1240px){
+    .subscription{
+        padding-bottom: 520px;
+    }
+    .inpayment{
+        margin-top: 0%;
+    }
+    .paysub button{
+        margin-bottom: 10px;
+    }
+    #paynone{
+        display: none;
+    }
+    #secondtotal{
+        display: block;
+    }
+}
+@media(max-width:836px) and (min-width:760px){
+    .subscription{
+        padding-bottom: 1070px;
+    }
+}
+@media(max-width:505px){
+    .product-item div{
+        display: flex;
+        height: 195px;
+        width: 450px;
+    }
+    .product-item div img{
+        width: 190px;
+    }
+    .product-item div nav span{
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        -webkit-line-clamp: 5;
+        height: 5.1em;
+    }
+    .carditem div img{
+        width: 150px;
+    }
+    .carditem div nav span{
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        -webkit-line-clamp: 3;
+        height: 3.6em;
+    }
+}
+@media(max-width:1443px){
+    .order{
+        position: absolute;
+    }
+    .ordermain{
+        height:700px;
+    }
+}
